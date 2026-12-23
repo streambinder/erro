@@ -141,6 +141,7 @@ jobs:
         with:
           name: resume
           path: build/*
+          retention-days: 7
       - name: Generate date output
         id: date
         run: echo today="$(date +'%Y-%m-%d')" >> "$GITHUB_OUTPUT"
